@@ -1,0 +1,7 @@
+# config.yaml
+port: 8088
+dataset: "EQUS.MINI"             # Databento dataset
+sound_file: "web/sounds/hey.mp3" # served to browser as /alert.mp3
+history_limit: 500               # in‑memory alert history per server
+# optional: how many minutes of history to draw in each mini-chart
+mini_chart_lookback_min: 120     # default if omitted: 120
